@@ -48,3 +48,5 @@ Dictionary
 Dev docs
 
 Context - help me where I am, browser or IDE etc., How? Idk yet
+
+Accessibilities like - Take screenshots, record screen, navigate virtual desktops...
