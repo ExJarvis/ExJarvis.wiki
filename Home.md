@@ -1,6 +1,6 @@
 # Clouds 
 
-Notes - categories, relevance, timeline, connections (graph)
+Notes - voice (transcribe), categories, relevance, timeline, connections (graph)
 
 Personal web search - Bookmarks, Browsing history, open tabs
 
@@ -50,3 +50,7 @@ Dev docs
 Context - help me where I am, browser or IDE etc., How? Idk yet
 
 Accessibilities like - Take screenshots, record screen, navigate virtual desktops...
+
+Voice control - Google Assistant (Jarvis), Chatbot
+
+
