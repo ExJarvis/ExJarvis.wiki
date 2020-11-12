@@ -29,7 +29,8 @@ every search is part of a research which may include more searches and also craw
 [webpage2html](https://github.com/zTrix/webpage2html),
 [node-website-scraper](https://github.com/website-scraper/node-website-scraper),
 [scrape-it](https://github.com/IonicaBizau/scrape-it),
-[headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler)
+[headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler),
+[puppeteer](https://stackoverflow.com/questions/54814323/puppeteer-how-to-download-entire-web-page-for-offline-use)
 
 ### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
