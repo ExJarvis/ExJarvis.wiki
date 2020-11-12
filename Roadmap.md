@@ -1,6 +1,6 @@
 ## Bugs 🙅
 
-#### White screen with packaged mac app 🔥
+#### White screen with packaged mac app 💡 
 But if run directly from the executable (inside the app contents), then works!
 
 ## Upcoming 🎁 
