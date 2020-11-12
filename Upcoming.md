@@ -24,8 +24,8 @@ every search is part of a research which may include more searches and also craw
 * user can note key takeaways from those pages
 * summarise the research - maybe list down the takeaways at one place etc.
 * iframe caching? or fetch pages on backend and serve from db? 🔥
-> nodejs webpage archive
-[archivebox](https://archivebox.io/),
+> webpage archive & serve  
+[archivebox](https://archivebox.io/), [webpage2html](https://github.com/zTrix/webpage2html), [node-website-scraper](https://github.com/website-scraper/node-website-scraper), [scrape-it](https://github.com/IonicaBizau/scrape-it)
 
 ### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
