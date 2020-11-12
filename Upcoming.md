@@ -23,6 +23,7 @@ every search is part of a research which may include more searches and also craw
 * organise visited links during research
 * user can note key takeaways from those pages
 * summarise the research - maybe list down the takeaways at one place etc.
+* iframe caching? 🔥
 
 ### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
