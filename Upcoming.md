@@ -25,7 +25,11 @@ every search is part of a research which may include more searches and also craw
 * summarise the research - maybe list down the takeaways at one place etc.
 * iframe caching? or fetch pages on backend and serve from db? 🔥
 > webpage archive & serve  
-[archivebox](https://archivebox.io/), [webpage2html](https://github.com/zTrix/webpage2html), [node-website-scraper](https://github.com/website-scraper/node-website-scraper), [scrape-it](https://github.com/IonicaBizau/scrape-it)
+[archivebox](https://archivebox.io/),
+[webpage2html](https://github.com/zTrix/webpage2html),
+[node-website-scraper](https://github.com/website-scraper/node-website-scraper),
+[scrape-it](https://github.com/IonicaBizau/scrape-it),
+[headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler)
 
 ### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
