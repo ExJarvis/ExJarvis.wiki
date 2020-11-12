@@ -14,9 +14,16 @@ Using `sqlite`
 * connections (graph)
 
 ### ❗ Google **Re**-Search
-* more text
-* mark seen
 * manage research sessions  
 every search is part of a research which may include more searches and also crawling from inside the searched page to another
+* more text
+* mark seen
+* search query history
+* group search query history in research sessions
+* organise visited links during research
+* user can note key takeaways from those pages
+* summarise the research - maybe list down the takeaways at one place etc.
+
+### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
 * tab groups?
