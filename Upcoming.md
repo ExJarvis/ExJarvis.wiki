@@ -16,5 +16,5 @@ Using `sqlite`
 ### ❗ Google **Re**-Search
 * more text
 * mark seen
-* manage research sessions
+* manage research sessions  
 every search is part of a research which may include more searches and also crawling from inside the searched page to another
