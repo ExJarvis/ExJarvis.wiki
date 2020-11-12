@@ -12,3 +12,9 @@ Using `sqlite`
 * relevance
 * timeline
 * connections (graph)
+
+### ❗ Google **Re**-Search
+* more text
+* mark seen
+* manage research sessions
+every search is part of a research which may include more searches and also crawling from inside the searched page to another
