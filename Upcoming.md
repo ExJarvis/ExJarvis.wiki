@@ -18,5 +18,5 @@ Using `sqlite`
 * mark seen
 * manage research sessions  
 every search is part of a research which may include more searches and also crawling from inside the searched page to another
-* search through tabs, bookmarks, history | full text search?
+* search through tabs, bookmarks, history | search through content as well?
 * tab groups?
