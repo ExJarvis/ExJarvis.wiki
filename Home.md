@@ -6,6 +6,8 @@ Personal web search - Bookmarks, Browsing history, open tabs
 
 Google Search - More text search, mark seen, manage research sessions (every search is part of a research which may include more searches and also crawling from inside the searched page to another)
 
+Context - contextual things, needn't always be a fresh search
+
 Quick coding playground - quickly code and execute in famous languages (codepen type, but simpler, limited to one file only, more like Chrome console)
 
 Calculator
