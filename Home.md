@@ -14,7 +14,7 @@ Calculator
 
 Search engines (and other tools) - using tabs, just like Chrome
 
-Social network - feeds, searches (but avoid actions, open in browser for actions)
+Social network - (fb, twitter, email, insta) feeds, searches (but avoid actions, open in browser for actions? maybe allow some actions, like email?)
 
 Social clusters - crawl people, gather Intel, generate graph, only for fun, low priority
 
