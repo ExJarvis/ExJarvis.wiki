@@ -1,4 +1,4 @@
-# Clouds 
+### Unstructured thoughts 
 
 Notes - voice (transcribe), categories, relevance, timeline, connections (graph)
 
