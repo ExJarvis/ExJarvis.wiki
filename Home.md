@@ -41,7 +41,7 @@ Search utils - doc strings might help
 Quick chat - multiple platforms
 Search through chats - multiple platforms
 
-Borrow from competitors - [Alfred](https://www.alfredapp.com/help/overview), wox, listary etc...
+Borrow from competitors - [Alfred](https://www.alfredapp.com/help/overview), [wox](https://github.com/Wox-launcher/Wox/wiki/Default-Plugins), listary etc...
 
 Dictionary
 
