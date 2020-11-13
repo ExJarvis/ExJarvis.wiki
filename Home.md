@@ -49,7 +49,8 @@ Borrow from competitors -
 listary,
 [albert](https://github.com/albertlauncher/albert),
 [Ulauncher](https://github.com/Ulauncher/Ulauncher),
-[espanso](https://github.com/federico-terzi/espanso) etc...
+[espanso](https://github.com/federico-terzi/espanso),
+[quicksilver (looks outdated!)](https://qsapp.com/plugins.php) etc...
 
 Dictionary
 
