@@ -31,6 +31,7 @@ every search is part of a research which may include more searches and also craw
 [scrape-it](https://github.com/IonicaBizau/scrape-it),
 [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler),
 [puppeteer](https://stackoverflow.com/questions/54814323/puppeteer-how-to-download-entire-web-page-for-offline-use)
+* Chrome extension with `localhost` server?
 
 ### ❗ Explorer
 * search through tabs, bookmarks, history | search through content as well?
